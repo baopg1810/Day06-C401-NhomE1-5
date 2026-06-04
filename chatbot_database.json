@@ -1,0 +1,122 @@
+{
+    "metadata": {
+        "project": "AI Gợi ý chuyên khoa (Symptom-to-Specialty Assistant)",
+        "version": "1.0",
+        "description": "Database mẫu cho prototype AI phân luồng chuyên khoa y tế"
+    },
+    "specialties": [
+        {
+            "id": "tai_mui_hong",
+            "name": "Tai Mũi Họng",
+            "description": "Khám và điều trị các bệnh lý liên quan đến tai, mũi, họng và vùng đầu cổ.",
+            "keywords": [
+                "ho",
+                "đau họng",
+                "sổ mũi",
+                "viêm họng",
+                "ù tai",
+                "ngạt mũi",
+                "khàn tiếng"
+            ]
+        },
+        {
+            "id": "noi_tong_quat",
+            "name": "Nội tổng quát",
+            "description": "Khám, chẩn đoán các bệnh lý nội khoa chung, không đòi hỏi phẫu thuật.",
+            "keywords": [
+                "sốt",
+                "mệt mỏi",
+                "đau nhức",
+                "sụt cân",
+                "chóng mặt",
+                "đau đầu nhẹ"
+            ]
+        },
+        {
+            "id": "tieu_hoa",
+            "name": "Tiêu hóa",
+            "description": "Khám và điều trị các bệnh lý về dạ dày, ruột, gan, mật, tụy.",
+            "keywords": [
+                "đau bụng",
+                "đau thượng vị",
+                "buồn nôn",
+                "tiêu chảy",
+                "táo bón",
+                "ợ chua",
+                "đầy hơi"
+            ]
+        },
+        {
+            "id": "co_xuong_khop",
+            "name": "Cơ xương khớp",
+            "description": "Chẩn đoán và điều trị các bệnh lý về cơ, xương, khớp và dây chằng.",
+            "keywords": [
+                "đau khớp",
+                "nhức mỏi cơ",
+                "sưng khớp",
+                "chấn thương",
+                "đau lưng",
+                "cứng khớp"
+            ]
+        },
+        {
+            "id": "tim_mach",
+            "name": "Tim mạch",
+            "description": "Khám và điều trị các bệnh lý liên quan đến tim và mạch máu.",
+            "keywords": [
+                "hồi hộp",
+                "đánh trống ngực",
+                "huyết áp cao",
+                "tức ngực nhẹ"
+            ]
+        }
+    ],
+    "red_flags": [
+        {
+            "id": "rf_01",
+            "condition_name": "Tình trạng nguy kịch / Cấp cứu",
+            "keywords": [
+                "đau ngực dữ dội",
+                "khó thở",
+                "vã mồ hôi",
+                "mất ý thức",
+                "ngất xỉu",
+                "liệt nửa người",
+                "yếu đột ngột",
+                "nôn ra máu",
+                "đau đầu dữ dội đột ngột",
+                "co giật"
+            ],
+            "warning_level": "CRITICAL",
+            "message": "CẢNH BÁO: Triệu chứng của bạn có dấu hiệu nguy hiểm khẩn cấp.",
+            "action": "Dừng tư vấn chuyên khoa. Gọi ngay cấp cứu (115) hoặc đến cơ sở y tế gần nhất!",
+            "cta": "Gọi Cấp Cứu 115"
+        }
+    ],
+    "follow_up_rules": [
+        {
+            "vague_symptom": "đau bụng",
+            "follow_up_questions": [
+                "Bạn đau ở vùng nào (ví dụ: quanh rốn, thượng vị, hay bụng dưới)?",
+                "Cơn đau có liên quan đến bữa ăn không (trước/sau khi ăn)?",
+                "Bạn có kèm theo sốt, buồn nôn, hay tiêu chảy không?"
+            ]
+        },
+        {
+            "vague_symptom": "mệt",
+            "follow_up_questions": [
+                "Tình trạng mệt mỏi của bạn đã kéo dài bao lâu rồi?",
+                "Bạn có bị sốt hay sụt cân không rõ nguyên nhân không?",
+                "Bạn có cảm thấy khó thở hay tức ngực kèm theo không?"
+            ]
+        },
+        {
+            "vague_symptom": "đau đầu",
+            "follow_up_questions": [
+                "Cơn đau đầu ở vị trí nào (nửa đầu, sau gáy, hay toàn bộ đầu)?",
+                "Đau âm ỉ hay đau dữ dội đột ngột?",
+                "Bạn có bị buồn nôn, sợ ánh sáng hay chóng mặt không?"
+            ]
+        }
+    ]
+}

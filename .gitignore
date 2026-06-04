@@ -1,0 +1,57 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Cộng đồng ảo / Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Cấu hình môi trường chứa thông tin bảo mật (API Key, v.v.)
+.env
+.env.local
+.env.*.local
+
+# Trình chỉnh sửa mã (IDE)
+.vscode/
+.idea/
+.project
+.pydevproject
+.settings/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.gemini/
+
+# Streamlit config / cache / secrets
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# Hệ điều hành
+DS_Store
+Thumbs.db
+desktop.ini
+
+# Thư mục lưu nhật ký phiên chat (JSON logs) của người dùng
+logs/*.json
+!logs/.gitkeep
